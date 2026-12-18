@@ -137,5 +137,20 @@ footer{background:var(--navy);color:white;text-align:center;padding:32px 7%} foo
  <strong>Imani Christian Church of Kenya (ICCK)</strong><br>
  Kumwabudu Mungu katika roho na kweli · Yohana 4:23–24
 </footer>
+<!-- SUPABASE CONNECTION -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://ccsjwrhikhhsudjjtfre.supabase.co";
+
+const SUPABASE_ANON_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_ANON_KEY
+);
+
+console.log("Imani Church Supabase connected!");
+</script>
 </body>
 </html>
